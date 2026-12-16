@@ -1,4 +1,4 @@
-# 🚀 Full Stack Development – Learning Journal
+# 🚀 Full Stack Technology 
 
 *A journey of learning, experimenting, and building web applications.*
 

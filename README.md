@@ -1,199 +1,56 @@
-# 🚀 Full-Stack Development | My Learning Journey
+# 🚀 Full Stack Development – Learning Journal
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Full--Stack-Development-blueviolet?style=for-the-badge](https://img.shields.io/badge/Full--Stack-Development-blueviolet?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-Runtime-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-Runtime-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Express.js-Backend-black?style=for-the-badge&logo=express](https://img.shields.io/badge/Express.js-Backend-black?style=for-the-badge\&logo=express)" />
-&#x20; \<img src="[https://img.shields.io/badge/Git-GitHub-orange?style=for-the-badge&logo=github](https://img.shields.io/badge/Git-GitHub-orange?style=for-the-badge\&logo=github)" />
-\</p>
+*A journey of learning, experimenting, and building web applications.*
 
-\<p align="center">
-&#x20; \<b>Learn. Build. Experiment. Improve. Repeat.\</b>
-\</p>
+## 📌 About
 
----
+This repository documents my Full Stack Development learning journey, including weekly journals, practical work, setup guides, and development exercises.
 
-## 🌐 About This Repository
+## 🗺️ Learning Roadmap
 
-Welcome to my **Full-Stack Development** repository!
+1. Introduction to Full Stack Development
+2. Development Tools and Environment Setup
+3. HTML, CSS, and JavaScript
+4. Frontend Development with React
+5. Frontend Development with Angular
+6. Backend Development with Node.js
+7. Express.js and REST APIs
+8. Database Concepts with MongoDB
+9. Frontend and Backend Integration
+10. Full Stack Application Development
 
-This repository documents my journey of learning and exploring modern web development technologies. It serves as a practical workspace where I learn concepts, experiment with development tools, implement code examples, and gradually build my full-stack development skills.
+## 💻 Technologies & Tools
 
-My goal is to understand how frontend interfaces, backend services, APIs, and databases work together to create complete web applications.
+**Frontend**
 
-Rather than focusing only on theory, this repository emphasizes hands-on practice, structured learning journals, practical implementation, and continuous improvement.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 
-## 🎯 Learning Objectives
+**Backend & Database**
 
-- Understand client-server architecture and web application workflows.
-- Develop responsive interfaces using HTML, CSS, JavaScript, and React.js.
-- Build backend applications using Node.js and Express.js.
-- Understand RESTful API development and CRUD operations.
-- Learn database management using MongoDB.
-- Explore Angular and modern frontend development.
-- Practice Git, GitHub, and collaborative development workflows.
-- Build practical projects using real-world development techniques.
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
----
+**Development Tools**
 
-## 🛠️ Technology Stack
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-The following technologies form the foundation of my learning roadmap.
+## 📖 Weekly Learning Journal
 
-### 💻 Frontend Development
+| Week | Learning Topics | Documentation |
+|---|---|---|
+| Week 01 | Full Stack Fundamentals & Development Tools | [View Journal](journal/week-1/JOURNAL.md) |
+| Week 02 | Development Environment Setup | [View Journal](journal/week-2/JOURNAL.md) |
 
-| Technology | Purpose                                     |
-| ---------- | ------------------------------------------- |
-| HTML5      | Webpage structure and semantic markup       |
-| CSS3       | Styling, layouts, and responsive design     |
-| JavaScript | Application logic and interactivity         |
-| React.js   | Component-based user interfaces             |
-| Angular    | Structured frontend application development |
+*More weekly updates will be added as I continue learning.*
 
-### ⚙️ Backend Development
-
-| Technology | Purpose                                    |
-| ---------- | ------------------------------------------ |
-| Node.js    | JavaScript runtime environment             |
-| Express.js | Backend framework and REST API development |
-
-### 🗄️ Database Management
-
-| Technology      | Purpose                    |
-| --------------- | -------------------------- |
-| MongoDB         | NoSQL database management  |
-| MongoDB Compass | Visual database management |
-
-### 🔧 Development Tools
-
-| Tool               | Purpose                              |
-| ------------------ | ------------------------------------ |
-| Visual Studio Code | Code editor                          |
-| Git                | Version control                      |
-| GitHub             | Repository hosting and collaboration |
-| npm                | Package management                   |
-| Browser DevTools   | Debugging and inspection             |
-| Postman            | API testing                          |
-
----
-
-## 🏗️ Understanding Full-Stack Architecture
-
-A full-stack application consists of multiple interconnected layers.
-
-```text
-                FULL-STACK WEB APPLICATION
-                           |
-             +-------------+-------------+
-             |                           |
-        FRONTEND                     BACKEND
-             |                           |
-       React / Angular              Node.js
-             |                           |
-       HTML / CSS / JS               Express.js
-             |                           |
-             +-------------+-------------+
-                           |
-                       REST APIs
-                           |
-                        DATABASE
-                           |
-                        MongoDB
-```
-
-### How the application works
-
-1. The user interacts with the frontend.
-2. The frontend sends an HTTP request to the backend.
-3. Express.js processes the request.
-4. Node.js executes the server-side application logic.
-5. MongoDB stores or retrieves the required information.
-6. The backend returns a response.
-7. The frontend displays the result to the user.
-
----
-
-## 📚 Development Learning Modules
-
-My learning journey is organized into progressive modules.
-
-| Module | Learning Area                    | Technologies                  |
-| ------ | -------------------------------- | ----------------------------- |
-| 01     | Web Development Fundamentals     | HTML5, CSS3, JavaScript       |
-| 02     | Development Tools and Techniques | VS Code, Git, GitHub, CLI     |
-| 03     | Frontend Development             | React.js, Angular             |
-| 04     | Backend Development              | Node.js, Express.js           |
-| 05     | Database Management              | MongoDB                       |
-| 06     | API Development                  | REST APIs, HTTP, CRUD         |
-| 07     | Full-Stack Integration           | Frontend + Backend + Database |
-| 08     | Practical Applications           | Full-Stack Projects           |
-
----
-
-## 📖 Development Journals
-
-I maintain weekly development journals to document my learning progress, practical activities, challenges, and important takeaways.
-
-| Week    | Topic                                                                   | Documentation                               |
-| ------- | ----------------------------------------------------------------------- | ------------------------------------------- |
-| Week 01 | Foundations of Full-Stack Development and Tools & Techniques            | [Week 1 Journal](journal/week-1/JOURNAL.md) |
-| Week 02 | Installation and Setup of React, Express, Node.js, MongoDB, and Angular | [Week 2 Journal](journal/week-2/JOURNAL.md) |
-
-*More learning modules and journals will be added as development progresses.*
-
----
-
-## 🚀 Getting Started
-
-Follow these instructions to clone and run the currently implemented Express.js server.
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/sanjai-sanjai07/Full-stack.git
-```
-
-### 2. Navigate to the project directory
-
-```bash
-cd Full-stack
-```
-
-### 3. Install dependencies
-
-```bash
-npm install
-```
-
-### 4. Start the Express server
-
-```bash
-node server.js
-```
-
-### 5. Open the application
-
-Visit the following URL in your browser:
-
-```text
-http://localhost:3000
-```
-
-**Expected output:**
-
-```text
-Hello! Express.js is working!
-```
-
-Terminal output:
-
-```text
-Server running at http://localhost:3000
-```
-
----
-
-## 📂 Current Repository Structure
+## 📂 Repository Structure
 
 ```text
 Full-stack/
@@ -201,116 +58,32 @@ Full-stack/
 ├── journal/
 │   ├── week-1/
 │   │   └── JOURNAL.md
-│   │
 │   └── week-2/
 │       └── JOURNAL.md
 │
-├── .gitignore
-├── LICENSE
-├── README.md
 ├── package.json
 ├── package-lock.json
-└── server.js
+├── server.js
+├── .gitignore
+├── LICENSE
+└── README.md
 ```
 
-This represents the currently visible root-level repository structure. Additional frontend, database, and application modules will be incorporated as the project evolves.
+## 🎯 Learning Objectives
+
+- Understand modern web development concepts.
+- Create responsive frontend applications.
+- Develop backend services and APIs.
+- Learn database integration.
+- Practice version control using Git and GitHub.
+- Gain practical experience through projects.
+
+## 👨‍💻 Author
+
+**Sanjai**
+
+GitHub: [@sanjai-sanjai07](https://github.com/sanjai-sanjai07)
 
 ---
 
-## 🧪 Current Implementation
-
-The repository currently includes an initial Express.js server.
-
-### Basic Express Server
-
-```javascript
-const express = require('express');
-
-const app = express();
-
-app.get('/', (req, res) => {
-    res.send('Hello! Express.js is working!');
-});
-
-app.listen(3000, () => {
-    console.log('Server running at http://localhost:3000');
-});
-```
-
-**Implemented functionality:**
-
-- Express.js installation.
-- Node.js project initialization.
-- Basic HTTP GET route.
-- Server initialization on port 3000.
-- Browser-based endpoint verification.
-
----
-
-## 🛣️ Future Development Roadmap
-
-My next goal is to gradually transform this learning repository into a collection of practical full-stack implementations.
-
-- [x] Create GitHub repository.
-- [x] Initialize Node.js project.
-- [x] Install Express.js.
-- [x] Implement a basic Express server.
-- [x] Create initial development documentation.
-- [ ] Develop React.js frontend applications.
-- [ ] Explore Angular application development.
-- [ ] Implement RESTful API endpoints.
-- [ ] Integrate MongoDB with Express.js.
-- [ ] Implement CRUD operations.
-- [ ] Connect frontend applications with backend APIs.
-- [ ] Build complete full-stack projects.
-- [ ] Explore authentication and authorization.
-- [ ] Learn application deployment.
-
----
-
-## 💡 Challenges and Learning Approach
-
-Throughout this journey, I aim to:
-
-- Understand concepts before implementing them.
-- Practice writing clean and maintainable code.
-- Debug errors independently and learn from them.
-- Maintain proper project folder organization.
-- Use Git commits to track development progress.
-- Document important concepts and implementation steps.
-- Continuously explore modern development practices.
-
----
-
-## 🌟 My Vision
-
-My vision is to become a skilled full-stack developer capable of designing, developing, and maintaining complete web applications.
-
-I believe that consistent practice, practical implementation, and continuous learning are essential for becoming a better developer.
-
-This repository represents my progress from understanding fundamental concepts to developing real-world applications.
-
-**Every commit is a step forward. Every project is a new learning experience.**
-
----
-
-## 🤝 Connect and Explore
-
-- **GitHub:** [@sanjai-sanjai07](https://github.com/sanjai-sanjai07)
-- **Repository:** [Full-stack Development](https://github.com/sanjai-sanjai07/Full-stack)
-
----
-
-## 📄 License
-
-This repository is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
----
-
-\<p align="center">
-&#x20; \<b>🚀 Built with curiosity, consistency, and a passion for development.\</b>
-\</p>
-
-\<p align="center">
-&#x20; \<i>Learning Today. Building Tomorrow.\</i>
-\</p>
+⭐ *Learning every day. Improving with every project.*
